@@ -1,0 +1,91 @@
+========================================================================
+6SV Atmospheric Radiative Transfer — Detailed Output
+========================================================================
+Engine     : 6SV via Py6S
+6S binary  : /home/ubuntu/mamba_root/envs/py6s-env/bin/sixs
+6S version : 1.1
+
+INPUT CONFIGURATION
+------------------------------------------------------------------------
+  atmos_profile                = midlatitude_summer
+  water_vapor_g_cm2            = None
+  ozone_cm                     = None
+  aero_profile                 = continental
+  aot550                       = 0.3
+  solar_z                      = 30.0
+  solar_a                      = 140.0
+  view_z                       = 0.0
+  view_a                       = 0.0
+  month                        = 6
+  day                          = 21
+  wavelength_um                = 0.56
+  predefined_band              = None
+  ground_reflectance           = 0.3
+  measured_radiance            = 100.0
+  enable_atmos_corr            = True
+
+GEOMETRY & DATE
+------------------------------------------------------------------------
+  month                                      6
+  day                                        21
+  solar_z                                    30
+  solar_a                                    140
+  view_z                                     0
+  view_a                                     0
+  scattering_angle                           150
+  azimuthal_angle_difference                 140
+
+ATMOSPHERE
+------------------------------------------------------------------------
+  visibility                                 16.1
+  aot550                                     0.3
+  total_gaseous_transmittance                0.934
+  wv_above_aerosol                           0.278
+  wv_mixed_with_aerosol                      0.278
+  wv_under_aerosol                           0.278
+  ground_altitude                            0
+  ground_pressure                            1013
+
+SOLAR IRRADIANCE COMPONENTS
+------------------------------------------------------------------------
+  solar_spectrum                             1769.19
+  direct_solar_irradiance                    946.516
+  diffuse_solar_irradiance                   348.228
+  environmental_irradiance                   52.95
+  percent_direct_solar_irradiance            0.702
+  percent_diffuse_solar_irradiance           0.258
+  percent_environmental_irradiance           0.039
+
+RADIANCE / REFLECTANCE
+------------------------------------------------------------------------
+  apparent_radiance                          135.704
+  apparent_reflectance                       0.278251
+  atmospheric_intrinsic_radiance             23.99
+  atmospheric_intrinsic_reflectance          0.049
+  background_radiance                        26.912
+  background_reflectance                     0.055
+  pixel_radiance                             84.803
+  pixel_reflectance                          0.174
+  measured_radiance                          100
+  atmos_corrected_reflectance_lambertian     0.20672
+  atmos_corrected_reflectance_brdf           0.20672
+
+ATMOSPHERIC CORRECTION COEFFICIENTS (XA, XB, XC)
+------------------------------------------------------------------------
+  coef_xa                                    0.0028
+  coef_xb                                    0.06706
+  coef_xc                                    0.13096
+
+POLARIZATION
+------------------------------------------------------------------------
+  apparent_polarized_radiance                1.081
+  apparent_polarized_reflectance             0.0022
+  direction_of_plane_of_polarization         -50.1
+  total_polarization_ratio                   0.008
+
+DERIVED
+------------------------------------------------------------------------
+  surface_reflectance_from_measured_radiance 0.207163
+  correction_equation                        rho = y / (1 + xc * y),  y = xa * L - xb
+
+========================================================================
