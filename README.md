@@ -27,6 +27,11 @@ Content of this tutorial is as follows,
   3) TOA → surface reflectance demo on a synthetic multispectral scene
   4) Sensitivity to wrong atmosphere and Py6S / SR-product notes
 
+* 6SV user-friendly Python + PowerShell CLI (`sixsv_python/`)
+  1) Runs real Fortran 6SV via Py6S with detailed JSON/text/fulltext outputs
+  2) PowerShell install/run scripts for Windows terminals (`powershell/*.ps1`)
+  3) `sixsv correct` applies xa/xb/xc in pure Python
+
 * Section 1: Getting Started with Machine Learning
   1) Linear Regression
   2) Logistic Regression
