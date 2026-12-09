@@ -21,6 +21,12 @@ Libraries used this tutorial are as follows,
 
 Content of this tutorial is as follows,
 
+* Section 0: Atmospheric Correction with the 6S Model
+  1) Why atmospheric correction matters for remote sensing DL
+  2) 6S radiative transfer and correction coefficients (xa, xb, xc)
+  3) TOA → surface reflectance demo on a synthetic multispectral scene
+  4) Sensitivity to wrong atmosphere and Py6S / SR-product notes
+
 * Section 1: Getting Started with Machine Learning
   1) Linear Regression
   2) Logistic Regression
